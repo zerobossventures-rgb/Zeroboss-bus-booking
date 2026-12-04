@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZERO BOSS - Bus Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>ZERO BOSS</h1>
+    <p>Travel Across India</p>
+  </header>
+
+  <main>
+    <section class="search-box">
+      <h2>Find Your Bus</h2>
+
+<!-- FROM LOCATION -->
+<label>FROM STATE</label>
+<select id="fromState">
+    <option value="">Select State</option>
+</select>
+
+<label>FROM DISTRICT</label>
+<select id="fromDistrict" disabled>
+    <option value="">Select District</option>
+</select>
+
+<label>FROM CITY</label>
+<select id="fromCity" disabled>
+    <option value="">Select City</option>
+</select>
+
+<button type="button" id="swapBtn" class="swap-btn">
+    ⇅ SWAP CITIES
+</button>
+
+<!-- TO LOCATION -->
+<label>TO STATE</label>
+<select id="toState">
+    <option value="">Select State</option>
+</select>
+
+<label>TO DISTRICT</label>
+<select id="toDistrict" disabled>
+    <option value="">Select District</option>
+</select>
+
+<label>TO CITY</label>
+<select id="toCity" disabled>
+    <option value="">Select City</option>
+</select>
+
+      <label>Journey Date</label>
+      <input type="date" id="journeyDate">
+
+      <button id="searchBtn">Search Buses</button>
+    </section>
+
+    <section class="results">
+      <h2>Available Buses</h2>
+      <div id="busResults">
+        <p>Search your route to see buses.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ZERO BOSS</p>
+    <p>Smart Bus Booking Platform</p>
+  </footer>
+
+<script src="./js/app.js"></script>
+</body>
+</html>
