@@ -1,1 +1,102 @@
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #071426;
+  color: white;
+  padding: 15px;
+}
+
+header {
+  text-align: center;
+  padding: 25px 10px;
+  background: #102b42;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #20e69a;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #cbd5e1;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+}
+
+.search-box,
+.results {
+  background: #10243a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 18px;
+  color: #20e69a;
+}
+
+label {
+  display: block;
+  margin: 12px 0 7px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #38536b;
+  border-radius: 8px;
+  background: #071426;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #20e69a;
+  color: #071426;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.bus-card {
+  background: #19334c;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 14px;
+  border: 1px solid #38536b;
+}
+
+.bus-card h3 {
+  color: #20e69a;
+  margin-bottom: 10px;
+}
+
+.bus-card p {
+  margin: 7px 0;
+  color: #dbeafe;
+}
+
+footer {
+  text-align: center;
+  color: #94a3b8;
+  padding: 20px;
+  font-size: 13px;
+}
